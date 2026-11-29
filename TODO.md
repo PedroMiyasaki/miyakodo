@@ -46,6 +46,10 @@ A identidade Miyakodo está em `design/`.
 
 Backlog organiza atividades para o futuro.
 
+#### Edição de vídeo
+
+[ ] Validar os modos de edição de vídeo
+
 #### "Estratégia de 1 Reels -> 5 posts"
 
 [ ] Setar estratégia de como fazer isso
