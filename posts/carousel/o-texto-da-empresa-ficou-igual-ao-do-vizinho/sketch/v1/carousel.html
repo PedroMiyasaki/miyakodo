@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>O texto da empresa ficou igual ao do vizinho</title>
+<meta name="ideia" content="https://app.notion.com/p/428ffe7442fd817a9b5ed6dd19dd0521">
+<meta name="acp-phase" content="A · Audience">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --paper: #f6f4ee;
+  --ink: #280e03;
+  --mute: #aba199;
+  --green: #1a3010;
+  --accent: #db3c05;
+  --gold: #c1c167;
+  --blush: #d39ca7;
+  --serif: "Instrument Serif", "Times New Roman", serif;
+  --sans: "Poppins", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #aba199;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 0 80px;
+}
+
+.slide {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 72px 80px 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide.dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo { height: 42px; width: auto; display: block; }
+
+.handle {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.dark .handle { color: var(--gold); }
+
+.kicker {
+  margin-top: 56px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  margin-top: 28px;
+  font-size: 96px;
+  line-height: 0.96;
+  max-width: 13ch;
+}
+
+h1 em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.slide.capa .sub,
+.slide.leitura .sub { margin-top: auto; }
+
+.sub {
+  margin-top: 40px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.35;
+  max-width: 22em;
+}
+
+.dark .sub { color: var(--paper); }
+
+.lugares {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lugar {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 28px 36px;
+  font-family: var(--serif);
+  font-size: 64px;
+  line-height: 1;
+}
+
+.lugar:nth-child(2) { margin-left: 48px; }
+.lugar:nth-child(3) { margin-left: 96px; }
+
+.fecho {
+  margin-top: auto;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 42px;
+  line-height: 1.15;
+  max-width: 18ch;
+}
+
+h2 {
+  margin-top: 24px;
+  font-size: 84px;
+  line-height: 0.96;
+  max-width: 13ch;
+}
+
+h2 em { font-style: italic; color: var(--accent); }
+
+.fonte {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-size: 22px;
+  line-height: 1.4;
+  color: var(--green);
+  max-width: 36em;
+}
+
+.troca {
+  margin-top: 48px;
+  background: var(--blush);
+  color: var(--ink);
+  padding: 40px 40px 36px;
+}
+
+.troca p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 48px;
+  line-height: 1.12;
+}
+
+.nomes {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.nome {
+  border: 3px solid var(--ink);
+  padding: 28px 24px 32px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nome span {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.nome b {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.aviso {
+  margin-top: 28px;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.fatos {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.fato {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 3px solid var(--ink);
+}
+
+.fato i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 40px;
+  color: var(--accent);
+}
+
+.fato p {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.slide.teste h1 {
+  margin-top: 48px;
+  font-size: 108px;
+  max-width: 10ch;
+}
+
+.slide.teste .sub { font-size: 36px; max-width: 16em; }
+
+.leva {
+  margin-top: auto;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.leva li {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.25;
+  padding-left: 28px;
+  border-left: 4px solid var(--accent);
+}
+</style>
+</head>
+<body>
+
+<section class="slide dark capa">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Texto</p>
+  <h1>Troca o nome. O texto continua <em>de pé.</em></h1>
+  <p class="sub">Legenda, newsletter e site saíram no mesmo tom.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Onde</p>
+  <h2>Três lugares, o mesmo tom.</h2>
+  <div class="lugares">
+    <p class="lugar">Legenda</p>
+    <p class="lugar">Newsletter</p>
+    <p class="lugar">Site</p>
+  </div>
+  <p class="fecho">Dá para trocar o nome. A frase segue valendo.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O sinal</p>
+  <h2>O tom pessoal <em>denuncia.</em></h2>
+  <p class="sub">Os mesmos começos aparecem sobretudo quando o texto tenta soar pessoal.</p>
+  <p class="fonte">Respostas de um fio de pequeno negócio, 30 de novembro. Relato de quem leu, não pesquisa.</p>
+</section>
+
+<section class="slide leitura">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A leitura</p>
+  <h2>Quem nota desconta a empresa.</h2>
+  <p class="sub">O texto uniforme lê como menos autêntico. O nome da empresa sai, e a frase continua no lugar.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O teste</p>
+  <h2>A mesma frase, dois nomes.</h2>
+  <div class="troca">
+    <p>Aqui cada cliente é tratado como único, com atenção de verdade.</p>
+  </div>
+  <div class="nomes">
+    <div class="nome">
+      <span>No seu</span>
+      <b>A frase fica.</b>
+    </div>
+    <div class="nome">
+      <span>No do vizinho</span>
+      <b>A frase fica.</b>
+    </div>
+  </div>
+  <p class="aviso">Se cabe nos dois, o texto ainda é da categoria.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O fato</p>
+  <h2>Um fato que o vizinho não tem.</h2>
+  <div class="fatos">
+    <div class="fato"><i>01</i><p>O cliente desta semana, com o caso concreto.</p></div>
+    <div class="fato"><i>02</i><p>O preço, a recusa ou o prazo que você pratica.</p></div>
+    <div class="fato"><i>03</i><p>A cidade e o limite do serviço.</p></div>
+  </div>
+</section>
+
+<section class="slide dark teste">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Pra usar</p>
+  <h1>Troque o nome e leia em voz alta.</h1>
+  <p class="sub">Se a frase continua de pé com o nome do concorrente, falta um fato só seu.</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+Martin Syms, da BlackRock, disse que 80 dos 100 exemplos que mostra não precisam de IA. O passo é automação determinística. O modelo cobra por uso.
+
+A fala é de um evento de 19 de novembro, publicada em 27 de novembro. A conta é sobre os exemplos da palestra dele. Não é uma medição do mercado.
+
+No caso que ele descreveu, o agente olha exceções de liquidação, recomenda a correção e só altera a operação depois que uma pessoa aprova.
+
+Para o dono, o teste cabe em três perguntas. O passo sai igual toda vez? Escreva a regra. O caso muda e alguém precisa julgar? O modelo recomenda. Quem aprova a alteração está nomeado?
+
+A conta do modelo chega por uso. A regra, depois de escrita, não cobra de novo.
+
+Fonte: The Trade News, 27 de novembro de 2026.
+https://www.thetradenews.com/blackrock-takes-stock-of-agentic-ais-potential/
+
+#ia #operacao #gestao
+
+---
+Caracteres: 849
+ACP Phase: A · Audience
+Uso: legenda do Instagram e post do LinkedIn. O texto se sustenta sem os slides.
+Ideia: https://app.notion.com/p/426ffe7442fd81d695c5d71c544f1d69

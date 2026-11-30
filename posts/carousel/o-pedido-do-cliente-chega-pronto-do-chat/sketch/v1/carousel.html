@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>O pedido do cliente chega pronto do chat</title>
+<meta name="ideia" content="https://app.notion.com/p/428ffe7442fd8124959dcdf37934d70a">
+<meta name="acp-phase" content="A · Audience">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --paper: #f6f4ee;
+  --ink: #280e03;
+  --mute: #aba199;
+  --green: #1a3010;
+  --accent: #db3c05;
+  --gold: #c1c167;
+  --serif: "Instrument Serif", "Times New Roman", serif;
+  --sans: "Poppins", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #aba199;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 0 80px;
+}
+
+.slide {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 72px 80px 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide.dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo { height: 42px; width: auto; display: block; }
+
+.handle {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.dark .handle { color: var(--gold); }
+
+.kicker {
+  margin-top: 64px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1, h2, .row b {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  margin-top: 28px;
+  font-size: 104px;
+  line-height: 0.94;
+  max-width: 12ch;
+}
+
+h1 em, h2 em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.dark h1 { color: var(--paper); }
+
+.sub {
+  margin-top: 36px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.35;
+  max-width: 22em;
+}
+
+.bar {
+  margin-top: auto;
+  background: var(--green);
+  color: var(--paper);
+  margin-left: -80px;
+  margin-right: -80px;
+  margin-bottom: -80px;
+  padding: 48px 80px 56px;
+  font-family: var(--serif);
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+.rows {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  border-top: 3px solid var(--ink);
+  padding: 36px 0 32px;
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 20px;
+  align-items: baseline;
+}
+
+.row i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 44px;
+  color: var(--accent);
+}
+
+.row b {
+  font-size: 46px;
+  line-height: 1.05;
+}
+
+.fonte {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.4;
+  color: var(--green);
+  max-width: 34em;
+}
+
+.centro {
+  margin-top: 80px;
+  font-family: var(--serif);
+  font-size: 84px;
+  line-height: 0.98;
+  max-width: 14ch;
+}
+
+.centro em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.nota {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-size: 32px;
+  line-height: 1.35;
+  max-width: 22em;
+}
+
+.rules {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.rule {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.rule i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 56px;
+  line-height: 0.9;
+  color: var(--accent);
+}
+
+.rule p {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 1.25;
+  padding-top: 8px;
+}
+
+.par {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.box {
+  min-height: 320px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.box.verde { background: var(--green); color: var(--paper); }
+.box.papel { background: transparent; border: 3px solid var(--ink); }
+
+.box span {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.box.papel span { color: var(--accent); }
+
+.box b {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 1.02;
+}
+
+.slide.pergunta h1 { font-size: 112px; max-width: 11ch; margin-top: 64px; }
+.slide.pergunta .sub { font-size: 36px; max-width: 18em; color: var(--paper); }
+
+.leva {
+  margin-top: auto;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.leva li {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 1.25;
+  padding-left: 28px;
+  border-left: 4px solid var(--accent);
+}
+
+h2 {
+  margin-top: 28px;
+  font-size: 80px;
+  line-height: 0.96;
+  max-width: 14ch;
+}
+</style>
+</head>
+<body>
+
+<section class="slide dark">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Atendimento</p>
+  <h1>O pedido chegou pronto do <em>chat.</em></h1>
+  <p class="sub">Um texto longo, com perguntas que o serviço nem executa.</p>
+  <p class="bar">A lista ainda não é o trabalho.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O fio</p>
+  <h2>Três jeitos de reagir.</h2>
+  <div class="rows">
+    <div class="row"><i>01</i><b>Não responde uma a uma.</b></div>
+    <div class="row"><i>02</i><b>Sobe o preço para atravessar o texto.</b></div>
+    <div class="row"><i>03</i><b>Bloqueia o contato.</b></div>
+  </div>
+  <p class="fonte">Fio de prestadores, 30 de novembro. Um inspetor cita e-mails de duas a três páginas. Relato, não pesquisa.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O desencontro</p>
+  <p class="centro">Separe a lista <em>do trabalho.</em></p>
+  <p class="nota">O chat junta perguntas. O serviço executa um recorte. A resposta nomeia esse recorte.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A resposta</p>
+  <h2>Três linhas antes de responder.</h2>
+  <div class="rules">
+    <div class="rule">
+      <i>01</i>
+      <p>O que o serviço executa.</p>
+    </div>
+    <div class="rule">
+      <i>02</i>
+      <p>O que fica de fora desta lista.</p>
+    </div>
+    <div class="rule">
+      <i>03</i>
+      <p>O preço de ler o resto, se a leitura for trabalho.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A conta</p>
+  <h2>Atravessar o texto é item.</h2>
+  <div class="par">
+    <div class="box verde">
+      <span>Cobra</span>
+      <b>A leitura vira trabalho.</b>
+    </div>
+    <div class="box papel">
+      <span>Recusa</span>
+      <b>A lista fica de fora.</b>
+    </div>
+  </div>
+</section>
+
+<section class="slide dark pergunta">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A pergunta</p>
+  <h1>Qual destas é o trabalho?</h1>
+  <p class="sub">Se nenhuma pergunta é o serviço, o e-mail ainda não é pedido.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Pra usar</p>
+  <h2>A próxima resposta cabe em três linhas.</h2>
+  <ul class="leva">
+    <li>O que entra</li>
+    <li>O que fica de fora</li>
+    <li>O preço da leitura</li>
+  </ul>
+</section>
+
+</body>
+</html>
