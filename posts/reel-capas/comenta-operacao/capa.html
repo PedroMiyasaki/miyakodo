@@ -73,13 +73,17 @@ html, body {
   color: #280e03;
 }
 .mark {
-  background: #c1c167;
   color: #280e03;
   display: inline;
-  padding: 0.04em 0.14em;
+  padding: 0 0.14em;
   border-radius: 0;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+  background-image: linear-gradient(#c1c167, #c1c167);
+  background-repeat: no-repeat;
+  /* cap 0.72; faixa de 0.66 acima da base até 0.08 abaixo. Ascender 0.99. */
+  background-size: 100% 0.74em;
+  background-position: 0 0.33em;
 }
 .apoio {
   margin-top: 56px;
