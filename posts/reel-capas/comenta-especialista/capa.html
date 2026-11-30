@@ -83,12 +83,18 @@
 
     .mark {
       display: inline;
-      background: #b6cadb;
       color: #280e03;
-      padding: 0.04em 0.14em;
+      padding: 0 0.14em;
       border-radius: 0;
       -webkit-box-decoration-break: clone;
       box-decoration-break: clone;
+      background-color: transparent;
+      background-image: linear-gradient(#b6cadb, #b6cadb);
+      background-repeat: no-repeat;
+      /* cap height 0.72em; faixa de 0.06em acima das maiúsculas até 0.08em abaixo da base.
+         altura 0.86em; offset 0.21em a partir do ascender 0.99em. */
+      background-size: 100% 0.86em;
+      background-position: left 0.21em;
     }
 
     .apoio {
