@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>A OPENAI LANÇOU UMA IA ESPECÍFICA PARA ADVOGADOS</title>
+<!-- Fontes extraídas de design/fontes/*.zip em /tmp/miyakodo-reel-fonts/. Não versionar os ttf. -->
+<style>
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("file:///tmp/miyakodo-reel-fonts/InstrumentSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("file:///tmp/miyakodo-reel-fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 1080px;
+  height: 1920px;
+  background: #f6f4ee;
+}
+
+.canvas {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #f6f4ee;
+  color: #280e03;
+}
+
+.logo {
+  position: absolute;
+  top: 312px;
+  right: 96px;
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.copy {
+  position: absolute;
+  top: 520px;
+  left: 96px;
+  width: 888px;
+}
+
+.title {
+  width: 888px;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  /* 131px: em 150px o título não cabe em 3 linhas e a continuação cruza o mascote. 131px é o maior inteiro em que "UMA IA ESPECÍFICA" ainda fica dentro de 888px. */
+  font-size: 131px;
+  line-height: 1.05;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: uppercase;
+  color: #280e03;
+}
+
+.hl {
+  color: #280e03;
+  display: inline;
+  padding: 0 0.14em;
+  margin: 0 -0.14em;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: linear-gradient(#b6cadb, #b6cadb);
+  background-repeat: no-repeat;
+  background-size: 100% 0.86em;
+  background-position: left 0.21em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.hl-word {
+  white-space: nowrap;
+}
+
+.sub {
+  margin-top: 56px;
+  /* 760px: em 888px o "O" da segunda frase sobe para o fim da primeira. */
+  max-width: 760px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  font-size: 44px;
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-align: left;
+  color: #280e03;
+}
+
+.mascot {
+  position: absolute;
+  right: 72px;
+  bottom: 240px;
+  height: 560px;
+  width: auto;
+  display: block;
+}
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="logo" src="../../../design/logo/png/vertical/MIYAKODO_VERTICAL1.png" alt="">
+  <div class="copy">
+    <h1 class="title">A OPENAI LANÇOU UMA IA ESPECÍFICA <span class="hl hl-word">PARA ADVOGADOS</span></h1>
+    <p class="sub">Harvey e Legora entram primeiro. O modelo não é novo.</p>
+  </div>
+  <img class="mascot" src="../../../design/mascote-e-textura/png/MASCOTE_1.png" alt="">
+</div>
+</body>
+</html>
