@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>comenta-operacao</title>
+<!-- Fontes extraídas de design/fontes/*.zip para posts/reel-capas/.tools/fontes/ (gitignored). -->
+<style>
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../.tools/fontes/InstrumentSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("../.tools/fontes/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #1a3010;
+}
+.capa {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  background: #1a3010;
+  color: #f6f4ee;
+}
+.logo {
+  position: absolute;
+  top: 312px;
+  right: 96px;
+  width: 150px;
+  height: auto;
+  display: block;
+}
+.miolo {
+  position: absolute;
+  top: 640px;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.label {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 52px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #f6f4ee;
+}
+.keyword {
+  margin-top: 32px;
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 190px;
+  /* A métrica da Instrument Serif (asc 990 + desc 310) mais o padding
+     vertical do marca-texto. O line-height envolve a barra, e os gaps
+     de 32px e 56px ficam fora dela. */
+  line-height: 1.38;
+  letter-spacing: 0;
+  text-align: center;
+  color: #280e03;
+}
+.mark {
+  background: #c1c167;
+  color: #280e03;
+  display: inline;
+  padding: 0.04em 0.14em;
+  border-radius: 0;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.apoio {
+  margin-top: 56px;
+  max-width: 760px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 44px;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: #f6f4ee;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<article class="capa">
+  <img class="logo" src="../../../design/logo/png/vertical/MIYAKODO_VERTICAL3.png" alt="">
+  <div class="miolo">
+    <p class="label">comenta:</p>
+    <p class="keyword"><span class="mark">“operação”</span></p>
+    <p class="apoio">Eu envio o material no direct para quem quiser saber mais.</p>
+  </div>
+</article>
+</body>
+</html>
