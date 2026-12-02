@@ -1,6 +1,6 @@
 # Memorando: tráfego para o webinar
 
-Vigente desde 02/12/2026. Vale até o webinar de 12/12/2026. Depois disso, revisar. Se a data já passou e este arquivo não foi atualizado, a rodada trata a dor central sem ponte para o webinar e registra isso em `lacunas`. Não invente outro destino.
+Vigente desde 02/12/2026. Vale até o webinar de 19/12/2026. Depois disso, revisar. Se a data já passou e este arquivo não foi atualizado, a rodada trata a dor central sem ponte para o webinar e registra isso em `lacunas`. Não invente outro destino.
 
 Este é o memorando da estratégia atual de conteúdo. Não substitui o [`MEMORANDO.MD`](../MEMORANDO.MD), que trata da frente como um todo.
 
@@ -10,7 +10,7 @@ O conteúdo do `@pedro.miyasaki.ia` existe, neste período, para levar tráfego 
 
 ## Destino
 
-Webinar ao vivo **IA Sem Hype em 60 Dias**, sábado, 12/12/2026. Quem participa sai com o roadmap do zero ao primeiro projeto de IA da empresa, com critério, primeiros princípios e governança antes da ferramenta.
+Webinar ao vivo **IA Sem Hype em 60 Dias**, sábado, 19/12/2026. Quem participa sai com o roadmap do zero ao primeiro projeto de IA da empresa, com critério, primeiros princípios e governança antes da ferramenta.
 
 A inscrição é na Eduzz. A URL da página de inscrição ainda não está no repositório nem no índice [Miyakodo](https://app.notion.com/p/41fffe7442fd81918762cf603f6cb359). Quando existir, entre aqui e no [`webinar/README.md`](../webinar/README.md). Não invente o link.
 

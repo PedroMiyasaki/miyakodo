@@ -65,7 +65,7 @@ A fonte canônica desta estratégia é o [`docs/memorando-trafego-webinar.md`](.
 
 O destino de hoje:
 
-- **Webinar IA Sem Hype em 60 Dias**, ao vivo, com inscrição na Eduzz. A data registrada é 12/12/2026. A URL da página de inscrição ainda não está no repositório. Confira em [`webinar/README.md`](../../../../webinar/README.md) e no memorando se algo mudou.
+- **Webinar IA Sem Hype em 60 Dias**, ao vivo, com inscrição na Eduzz. A data registrada é 19/12/2026. A URL da página de inscrição ainda não está no repositório. Confira em [`webinar/README.md`](../../../../webinar/README.md) e no memorando se algo mudou.
 - No fim, quem participa recebe o roadmap "IA Sem Hype em 60 Dias": do zero ao primeiro projeto de IA da empresa.
 - A promessa: tirar o empresário da ansiedade com IA e dar um caminho para uma aplicação que mexe no resultado, com critério, primeiros princípios e governança antes da ferramenta.
 
