@@ -1,8 +1,8 @@
 # Fontes de referência
 
-Lista editável pelo Pedro. A estratégia `fontes-de-referencia` percorre esta lista. As outras estratégias não são obrigadas a passar por aqui. Uma página achada no caminho pode sustentar uma ideia. Ela não entra nesta lista sozinha. Fonte nova só entra quando o Pedro pedir.
+Lista editável pelo Pedro. A estratégia [fontes-de-referencia](../estrategias/fontes-de-referencia.md) percorre esta lista. As outras estratégias não são obrigadas a passar por aqui. Uma página achada no caminho pode sustentar uma ideia. Ela não entra nesta lista sozinha. Fonte nova só entra quando o Pedro pedir.
 
-Cada item é um ponto de partida. Abra o original, confira a data e aplique a lente de [themes.md](themes.md). Anúncio da própria empresa não prova adoção. Número de case é alegação de quem vendeu, salvo quando houver outra fonte.
+Cada item é um ponto de partida. Abra o original, confira a data e aplique a [lente](lente.md) e o [ICP](icp.md). Anúncio da própria empresa não prova adoção. Número de case é alegação de quem vendeu, salvo quando houver outra fonte.
 
 ## Laboratórios e produto
 
@@ -30,6 +30,28 @@ Digest é índice. A data que importa é a do fato original. The Batch, Import A
 - **r/LocalLLaMA**: https://www.reddit.com/r/LocalLLaMA/top/?t=day
 
 Sirva o relato quando ele mostrar um limite, um custo ou um uso que o dono reconhece. Discussão de hardware, peso de modelo e benchmark puro fica de fora. No Hacker News, o comentário não substitui o fato.
+
+## Gestão e pesquisa de adoção
+
+Entraram na refatoração do enxame, em 02/12/2026, porque falam com quem decide a adoção, não com quem constrói o modelo.
+
+- **One Useful Thing, Ethan Mollick**: https://www.oneusefulthing.org/
+- **MIT Sloan Management Review, IA**: https://sloanreview.mit.edu/topic/data-ai-machine-learning/
+- **Harvard Business Review, IA**: https://hbr.org/topic/subject/ai-and-machine-learning
+- **McKinsey, QuantumBlack Insights**: https://www.mckinsey.com/capabilities/quantumblack/our-insights
+- **BCG, Artificial Intelligence**: https://www.bcg.com/capabilities/artificial-intelligence/insights
+- **Microsoft Work Trend Index**: https://www.microsoft.com/en-us/worklab/work-trend-index
+
+McKinsey e BCG costumam recusar acesso automático. Se a página não abrir, registre a lacuna e siga. Relatório de consultoria é pesquisa de quem também vende projeto. Use o dado com o nome de quem mediu, a amostra e a data. Pesquisa nova só conta quando foi publicada na janela.
+
+## Brasil
+
+- **Valor Econômico, Tecnologia**: https://valor.globo.com/empresas/tecnologia/
+- **NeoFeed**: https://neofeed.com.br/
+- **Exame, Inteligência Artificial**: https://exame.com/inteligencia-artificial/
+- **ANPD, notícias**: https://www.gov.br/anpd/pt-br/assuntos/noticias
+
+Fonte brasileira entra quando o fato muda a decisão do dono aqui: regra nova, dado de adoção no país, empresa brasileira mostrando o que fez. Caso de empresa brasileira não vai para casos no exterior, mas pode sustentar uma ideia de fontes.
 
 ## Jurídico, quando a operação interessa a uma empresa
 
