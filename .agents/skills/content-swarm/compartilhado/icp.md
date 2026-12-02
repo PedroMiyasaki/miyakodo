@@ -9,7 +9,8 @@ Este arquivo resume, não substitui. As fontes canônicas são:
 - [Ementa](https://app.notion.com/p/41fffe7442fd80738d88d30e68641a3b), no Notion, seção "Anotações pré-ementa", subseções "Público-alvo", "Promessa e transformação" e "Tom e crafting". É o retrato mais completo do ICP.
 - [Conclusões e definições do primeiro produto](https://app.notion.com/p/41fffe7442fd81acbf6cf6a25c2fa772), no Notion, seção 2 (Público). Ainda fala em pequenas e médias. A ementa corrigiu para média empresa em 21/11/2026.
 - [`webinar/README.md`](../../../../webinar/README.md): o produto, o público e a ementa resumida.
-- [`MEMORANDO.MD`](../../../../MEMORANDO.MD): a estratégia da frente de conteúdo.
+- [`MEMORANDO.MD`](../../../../MEMORANDO.MD): a estratégia da frente de conteúdo como um todo.
+- [`docs/memorando-trafego-webinar.md`](../../../../docs/memorando-trafego-webinar.md): a estratégia atual de conteúdo, de rotear tráfego para o webinar. É o memorando que a skill deve seguir neste período.
 
 Se este resumo e a fonte divergirem, vale a fonte. Diga a divergência em `lacunas`. Não edite nenhuma dessas fontes.
 
@@ -60,11 +61,11 @@ Uma dor fora desta lista entra quando o ICP claramente a sente. Dor de quem vend
 
 ## Estratégia atual: levar o tráfego para o webinar
 
-O [`MEMORANDO.MD`](../../../../MEMORANDO.MD) fixa que conteúdo e audiência qualificada vêm antes de qualquer outra peça. Em 02/12/2026 o Pedro definiu o desdobramento atual: o conteúdo existe para rotear tráfego qualificado para o webinar. Essa orientação ainda não está escrita no memorando e vale até o Pedro mudar.
+A fonte canônica desta estratégia é o [`docs/memorando-trafego-webinar.md`](../../../../docs/memorando-trafego-webinar.md). Leia o memorando. Ele fixa o destino, a dor central, a regra dos 50%, o jeito de rotear sem prometer demais e a validade. Se este resumo e o memorando divergirem, vale o memorando.
 
 O destino de hoje:
 
-- **Webinar IA Sem Hype em 60 Dias**, ao vivo, com inscrição na Eduzz. A data registrada é 12/12/2026. Confira em [`webinar/README.md`](../../../../webinar/README.md) e no [TODO.md](../../../../TODO.md) se algo mudou.
+- **Webinar IA Sem Hype em 60 Dias**, ao vivo, com inscrição na Eduzz. A data registrada é 19/12/2026. A URL da página de inscrição ainda não está no repositório. Confira em [`webinar/README.md`](../../../../webinar/README.md) e no memorando se algo mudou.
 - No fim, quem participa recebe o roadmap "IA Sem Hype em 60 Dias": do zero ao primeiro projeto de IA da empresa.
 - A promessa: tirar o empresário da ansiedade com IA e dar um caminho para uma aplicação que mexe no resultado, com critério, primeiros princípios e governança antes da ferramenta.
 
@@ -76,4 +77,4 @@ A ementa, que é o que o webinar resolve, tem cinco partes. A ponte de uma ideia
 4. **Padrões de projeto:** especialista aumentado, atendimento de clientes, talk to your data, compliance, documentos para o ERP, monitoramento e diagnóstico de desvios. Os arquivos estão em [`webinar/padroes-de-projeto/`](../../../../webinar/padroes-de-projeto/).
 5. **Framework e roadmap:** problema de negócio, conceitos, desenho de solução e ciclo de implementação; o roadmap de 60 dias.
 
-Se a data do webinar já passou quando a rodada rodar, não invente outro destino. Trate a dor central sem ponte e escreva em `lacunas` que o destino precisa ser atualizado neste arquivo.
+Se a data do webinar já passou quando a rodada rodar, siga o memorando: não invente outro destino, trate a dor central sem ponte e escreva em `lacunas` que o memorando precisa ser atualizado.
