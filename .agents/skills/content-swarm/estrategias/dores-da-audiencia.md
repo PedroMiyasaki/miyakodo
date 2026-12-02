@@ -12,9 +12,10 @@ A ideia nomeia o travamento. Não responde o travamento por inteiro e não escre
 
 ## Leia antes, nesta ordem
 
-1. [ICP e estratégia atual](../compartilhado/icp.md). Obrigatório e inteiro. Ele tem o retrato do dono, o catálogo das dores, o destino de hoje (webinar IA Sem Hype em 60 Dias) e as cinco partes da ementa que servem de ponte.
-2. [Lente](../compartilhado/lente.md) e [contrato](../compartilhado/contrato.md).
-3. Se precisar de mais nuance sobre o público, a fonte canônica do ICP é a [Ementa](https://app.notion.com/p/41fffe7442fd80738d88d30e68641a3b), seção "Anotações pré-ementa". Só leia, não edite.
+1. [Memorando: tráfego para o webinar](../../../../docs/memorando-trafego-webinar.md). Obrigatório. É a estratégia vigente: destino, dor central, regra dos 50% e como rotear sem prometer demais.
+2. [ICP e estratégia atual](../compartilhado/icp.md). Obrigatório e inteiro. Ele tem o retrato do dono, o catálogo das dores e as cinco partes da ementa que servem de ponte.
+3. [Lente](../compartilhado/lente.md) e [contrato](../compartilhado/contrato.md).
+4. Se precisar de mais nuance sobre o público, a fonte canônica do ICP é a [Ementa](https://app.notion.com/p/41fffe7442fd80738d88d30e68641a3b), seção "Anotações pré-ementa". Só leia, não edite.
 
 ## A regra da proporção
 
@@ -26,7 +27,7 @@ Se não houver ideias de dor central suficientes para manter a proporção, cort
 
 ## Por que a dor central
 
-A estratégia do momento é capitalizar o sentimento de confusão. Quase todo dono de empresa média está nesse estado: sabe que precisa usar IA, ouve dez coisas diferentes por dia e não tem critério para decidir. O webinar foi desenhado para exatamente essa pessoa: ele dá princípios, um mapa de maturidade, padrões e um roadmap para sair da confusão e chegar ao primeiro projeto que mexe no resultado.
+A estratégia do momento, no [memorando de tráfego para o webinar](../../../../docs/memorando-trafego-webinar.md), é capitalizar o sentimento de confusão. Quase todo dono de empresa média está nesse estado: sabe que precisa usar IA, ouve dez coisas diferentes por dia e não tem critério para decidir. O webinar foi desenhado para exatamente essa pessoa: ele dá princípios, um mapa de maturidade, padrões e um roadmap para sair da confusão e chegar ao primeiro projeto que mexe no resultado.
 
 Conteúdo que nomeia a confusão com precisão faz três coisas: o dono se reconhece ("é exatamente isso"), percebe que o problema tem causa (falta de critério, não falta de ferramenta) e entende que existe um caminho. Esse é o tráfego qualificado que o webinar precisa.
 
