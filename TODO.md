@@ -8,7 +8,8 @@ Este arquivo organiza as atividades gerais, separadas entre Pedro e Sofia. Tudo 
 
 O fechamento do webinar está em [webinar/README.md](webinar/README.md). Nesta lista, a tarefa abaixo é minha, não da Sofia.
 
-[ ] Escrever o roadmap do zero ao primeiro projeto de IA da empresa. Detalhe em [webinar/README.md](webinar/README.md), tarefa "Roadmap do zero ao primeiro projeto de IA da empresa".
+[ ] Finalizar o produto IA Sem Hype em 60 Dias (roadmap do zero ao primeiro projeto de IA da empresa). Detalhe em [webinar/README.md](webinar/README.md), tarefa "Roadmap do zero ao primeiro projeto de IA da empresa".
+[ ] Ajustar os slides do webinar no Figma para bater com a filosofia do produto IA Sem Hype em 60 Dias.
 
 ### Imediatas
 
@@ -19,6 +20,10 @@ Imediatas organiza o que está sendo feito agora, ou as próximas da lista. Pelo
 [ ] Semana que vem (28 nov e 29 nov): executar a rotina de conteúdo em `rotinas/gravacao-viral/` (sábado e domingo)
 
 #### Outros
+
+##### Edição de vídeo
+
+[ ] Revisar os dois modos de edição de vídeo (sem gravação e com gravação)
 
 ##### Fazer ementa do primeiro curso/webinar
 
@@ -45,10 +50,6 @@ A identidade Miyakodo está em `design/`.
 ### Backlog
 
 Backlog organiza atividades para o futuro.
-
-#### Edição de vídeo
-
-[ ] Validar os modos de edição de vídeo
 
 #### "Estratégia de 1 Reels -> 5 posts"
 
