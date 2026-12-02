@@ -5,7 +5,7 @@ Cada fonte que falha vira uma lacuna. As outras continuam.
 Saída: um JSON na saída padrão.
 
 Uso:
-  python3 .agents/skills/content-research/scripts/fontes_virais.py --horas 24
+  python3 .agents/skills/content-swarm/scripts/fontes_virais.py --horas 24
 """
 
 from __future__ import annotations
@@ -26,17 +26,30 @@ UA = (
 
 # Canais cujo RSS devolve data e views sem chave.
 # A busca livre do YouTube não devolve lista neste ambiente.
+# O terceiro campo diz se o título precisa citar IA: canais de negócio falam de tudo.
 CANAIS_YOUTUBE = (
-    ("Fireship", "UCsBjURrPoezykLs9EqgamOA"),
-    ("Y Combinator", "UCcefcZRL2oaA_uBNeo5UOWg"),
-    ("a16z", "UC9cn0TuPq4dnbTY-CBsm8XA"),
+    ("Fireship", "UCsBjURrPoezykLs9EqgamOA", False),
+    ("Y Combinator", "UCcefcZRL2oaA_uBNeo5UOWg", False),
+    ("a16z", "UC9cn0TuPq4dnbTY-CBsm8XA", False),
+    ("AI News & Strategy Daily, Nate B Jones", "UC0C-17n9iuUQPylguM1d-lQ", False),
+    ("AI Explained", "UCNJ1Ymd5yFuUPtn21xtRbbw", False),
+    ("Lenny's Podcast", "UC6t1O76G0jYXOAoYCm153dA", True),
+    ("Greg Isenberg", "UCPjNBjflYl0-HQtUvOx0Ibw", True),
+    ("The Diary Of A CEO", "UCGq-a57w-aPwyi3pW7XLiHw", True),
+    ("My First Million Clips", "UCxoRKax_0vHaulMbceZtAwA", True),
+    ("G4 Business", "UCaS-AoEjJtZ-2rD86xEbJvQ", True),
+    ("G4 Podcasts", "UCSjnBSU0AaeTwxyeeEjwwng", True),
+    ("StartSe", "UCV2IME21zpZ72ZqnXkTqOhg", True),
 )
 
-CONSULTAS_HN = ("agents", "AI", "ChatGPT")
+CONSULTAS_HN = ("AI", "agents", "ChatGPT", "LLM", "OpenAI", "Anthropic", "Claude")
+
+# Top do dia por sub. A pontuação de cada post vale só dentro do próprio sub.
+SUBS_REDDIT = ("ChatGPT", "artificial", "smallbusiness", "Entrepreneur", "LocalLLaMA")
 PONTOS_MINIMOS_HN = 40
 VIEWS_MINIMAS_YOUTUBE = 100_000
 TERMO_IA = re.compile(
-    r"\b(ia|ai|intelig[eê]ncia artificial|chatgpt|gemini|claude|agente|agentes)\b",
+    r"\b(ia|ai|a\.i\.|intelig[eê]ncia artificial|chatgpt|gpt|gemini|claude|openai|anthropic|llm|agente|agentes|agent|agents)\b",
     re.IGNORECASE,
 )
 
@@ -106,7 +119,7 @@ def hacker_news(inicio: datetime, agora: datetime) -> dict:
 def youtube(inicio: datetime, agora: datetime) -> dict:
     itens = []
     erros = []
-    for nome, canal in CANAIS_YOUTUBE:
+    for nome, canal, exige_ia in CANAIS_YOUTUBE:
         url = f"https://www.youtube.com/feeds/videos.xml?channel_id={canal}"
         try:
             texto = buscar(url).decode("utf-8", "replace")
@@ -126,6 +139,8 @@ def youtube(inicio: datetime, agora: datetime) -> dict:
             publicado = datetime.fromisoformat(pub.group(1).replace("Z", "+00:00"))
             if not dentro(publicado, inicio, agora):
                 continue
+            if exige_ia and not TERMO_IA.search(titulo.group(1)):
+                continue
             contagem = int(views.group(1))
             acima = mediana is not None and contagem >= mediana
             if contagem < VIEWS_MINIMAS_YOUTUBE and not acima:
@@ -136,15 +151,20 @@ def youtube(inicio: datetime, agora: datetime) -> dict:
                     "url": f"https://www.youtube.com/watch?v={video.group(1)}",
                     "canal": nome,
                     "publicado_em": iso(publicado),
-                    "engajamento": {"views": contagem, "mediana_do_canal": mediana},
+                    "engajamento": {
+                        "views": contagem,
+                        "mediana_do_canal": mediana,
+                        "vezes_a_mediana": round(contagem / mediana, 1) if mediana else None,
+                    },
                     "data_vem_de": "published do RSS do canal",
                 }
             )
+    itens.sort(key=lambda item: item["engajamento"]["vezes_a_mediana"] or 0, reverse=True)
     return {
         "nome": "youtube rss",
         "ok": bool(itens) or not erros,
         "erro": "; ".join(erros) or None,
-        "itens": itens[:8],
+        "itens": itens[:12],
     }
 
 
@@ -201,37 +221,41 @@ def trends_brasil(inicio: datetime, agora: datetime) -> dict:
 
 
 def reddit(inicio: datetime, agora: datetime) -> dict:
-    url = "https://www.reddit.com/r/LocalLLaMA/top.json?t=day&limit=10&raw_json=1"
-    try:
-        bruto = json.loads(buscar(url))
-    except Exception as exc:  # noqa: BLE001
-        return {
-            "nome": "reddit",
-            "ok": False,
-            "erro": f"sem acesso ({exc}). r/LocalLLaMA, r/ChatGPT e r/artificial ficam de fora nesta máquina.",
-            "itens": [],
-        }
     itens = []
-    for filho in bruto.get("data", {}).get("children", []):
-        dado = filho.get("data") or {}
-        if "created_utc" not in dado:
-            continue
-        publicado = datetime.fromtimestamp(dado["created_utc"], timezone.utc)
-        if not dentro(publicado, inicio, agora):
-            continue
-        itens.append(
-            {
-                "titulo": dado.get("title") or "",
-                "url": "https://www.reddit.com" + dado.get("permalink", ""),
-                "publicado_em": iso(publicado),
-                "engajamento": {
-                    "pontos": int(dado.get("score") or 0),
-                    "comentarios": int(dado.get("num_comments") or 0),
-                },
-                "data_vem_de": "created_utc do JSON",
+    for sub in SUBS_REDDIT:
+        url = f"https://www.reddit.com/r/{sub}/top.json?t=day&limit=10&raw_json=1"
+        try:
+            bruto = json.loads(buscar(url))
+        except Exception as exc:  # noqa: BLE001 - o Reddit costuma recusar robô
+            return {
+                "nome": "reddit",
+                "ok": bool(itens),
+                "erro": f"r/{sub}: sem acesso ({exc}). Os subs seguintes não foram tentados.",
+                "itens": itens,
             }
-        )
-    return {"nome": "reddit", "ok": True, "erro": None, "itens": itens[:8]}
+        for filho in bruto.get("data", {}).get("children", []):
+            dado = filho.get("data") or {}
+            if "created_utc" not in dado:
+                continue
+            publicado = datetime.fromtimestamp(dado["created_utc"], timezone.utc)
+            if not dentro(publicado, inicio, agora):
+                continue
+            if sub in ("smallbusiness", "Entrepreneur") and not TERMO_IA.search(dado.get("title") or ""):
+                continue
+            itens.append(
+                {
+                    "sub": sub,
+                    "titulo": dado.get("title") or "",
+                    "url": "https://www.reddit.com" + dado.get("permalink", ""),
+                    "publicado_em": iso(publicado),
+                    "engajamento": {
+                        "pontos": int(dado.get("score") or 0),
+                        "comentarios": int(dado.get("num_comments") or 0),
+                    },
+                    "data_vem_de": "created_utc do JSON",
+                }
+            )
+    return {"nome": "reddit", "ok": True, "erro": None, "itens": itens[:15]}
 
 
 def main() -> None:

@@ -80,7 +80,7 @@ Esta não é uma definição completa dessa voz. Ela reúne apenas os poucos pri
 
 Peça de conteúdo não abre pull request. Roteiro, post, rascunho, carrossel, artigo e saída de pesquisa entram por commit direto na `main`. A publicação na rede continua manual.
 
-Pull request é para código, skill e infraestrutura. Mudar uma skill, um script ou a configuração do repositório passa por branch e pull request. A skill `content-research` é infraestrutura quando o arquivo dela muda. A rodada diária dela não é: grava ideia no Notion e não abre pull request.
+Pull request é para código, skill e infraestrutura. Mudar uma skill, um script ou a configuração do repositório passa por branch e pull request. A skill `content-swarm` é infraestrutura quando um arquivo dela muda (inclusive estratégias e scripts). A rodada diária dela não é: grava ideia no Notion e não abre pull request.
 
 Saída intermediária ou que dá para gerar de novo não entra no git. O caminho está no `.gitignore`. Texto, HTML e imagem da peça continuam versionáveis. Vídeo publicado, áudio e render pesado ficam de fora.
 
@@ -92,7 +92,7 @@ O MCP do Notion conecta o repositório ao banco de ideias. O banco canônico é 
 
 Skills de produção usam o Notion para localizar e ler a ideia de origem. A escrita normalmente acontece apenas no fechamento, para registrar o status e o formato produzidos. O conteúdo da peça permanece nos arquivos locais. Siga sempre a regra da skill ativa, especialmente quando ela definir uma exceção.
 
-A skill `content-research` é a exceção de entrada. Na rodada diária ela cria ideias novas com `Status` `Pending`. Não altera o status de uma ideia que já existe e não publica.
+A skill `content-swarm` é a exceção de entrada. Na rodada diária, um enxame de agentes gera ideias e ela cria as novas com `Status` `Pending`. Não altera o status de uma ideia que já existe e não publica.
 
 ### Google Chrome
 

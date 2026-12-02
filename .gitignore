@@ -17,8 +17,8 @@ posts/carousel/**/_*.png
 posts/carousel/**/sketch/v*/[0-9]*.png
 posts/carousel/**/sketch/v*/story/[0-9]*.png
 
-# Pacote bruto da pesquisa diária. A entrega é a página no Notion.
-.agents/skills/content-research/runs/
+# Rascunho da rodada diária do content-swarm. A entrega é a página no Notion.
+.agents/skills/content-swarm/runs/
 
 edit/
 
