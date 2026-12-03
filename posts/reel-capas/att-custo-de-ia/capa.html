@@ -63,8 +63,7 @@ html, body {
   font-weight: 400;
   font-style: normal;
   font-synthesis: none;
-  /* 140px: em 150px a nota cobre o fim de "CAIU 2%". 140px é o maior inteiro em que o título fica acima dela. */
-  font-size: 140px;
+  font-size: 150px;
   line-height: 1.05;
   letter-spacing: 0;
   text-align: left;
@@ -94,8 +93,8 @@ html, body {
 
 .sub {
   margin-top: 56px;
-  /* 640px: a linha única termina em cima da nota. Assim "modelo aberto." desce e fica à esquerda dela. */
-  max-width: 640px;
+  /* 360px: a linha única cruza a nota. */
+  max-width: 360px;
   font-family: "Poppins", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -111,8 +110,9 @@ html, body {
   position: absolute;
   right: 72px;
   bottom: 240px;
-  height: 560px;
-  width: auto;
+  /* 508px: mesma largura do mascote de margem-da-nvidia. Em 560px de altura a nota cobre "CAIU 2%". */
+  width: 508px;
+  height: auto;
   display: block;
 }
 </style>
