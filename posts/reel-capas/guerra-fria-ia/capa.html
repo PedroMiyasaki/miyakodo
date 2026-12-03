@@ -1,119 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<title>TEM UMA GUERRA FRIA ACONTECENDO NA IA</title>
-<!-- Fontes extraídas de design/fontes/*.zip em /tmp/miyakodo-reel-fonts/. Não versionar os ttf. -->
-<style>
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("file:///tmp/miyakodo-reel-fonts/InstrumentSerif-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: block;
-}
-@font-face {
-  font-family: "Poppins";
-  src: url("file:///tmp/miyakodo-reel-fonts/Poppins-Regular.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: block;
-}
+  <!-- Fontes extraídas de design/fontes/*.zip em /tmp/miyakodo-reel-fonts/. Não versionar os ttf. -->
+  <meta charset="utf-8">
+  <title>TEM UMA GUERRA FRIA ACONTECENDO NA IA</title>
+  <style>
+    @font-face {
+      font-family: "Instrument Serif";
+      src: url("file:///tmp/miyakodo-reel-fonts/InstrumentSerif-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("file:///tmp/miyakodo-reel-fonts/Poppins-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html, body {
-  width: 1920px;
-  height: 1080px;
-  overflow: hidden;
-  background: #1a3010;
-}
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #1a3010;
+    }
 
-.canvas {
-  position: relative;
-  width: 1920px;
-  height: 1080px;
-  overflow: hidden;
-  background: #1a3010;
-  color: #f6f4ee;
-}
+    .logo {
+      position: absolute;
+      top: 312px;
+      right: 96px;
+      width: 150px;
+      height: auto;
+      display: block;
+    }
 
-.logo {
-  position: absolute;
-  top: 96px;
-  right: 96px;
-  width: 150px;
-  height: auto;
-  display: block;
-}
+    .copy {
+      position: absolute;
+      top: 520px;
+      left: 96px;
+      width: 888px;
+    }
 
-.copy {
-  position: absolute;
-  top: 50%;
-  left: 96px;
-  width: 1728px;
-  transform: translateY(-50%);
-}
+    .titulo {
+      width: 888px;
+      font-family: "Instrument Serif", serif;
+      font-weight: 400;
+      font-style: normal;
+      font-synthesis: none;
+      font-size: 150px;
+      line-height: 1.05;
+      letter-spacing: 0;
+      text-align: left;
+      text-transform: uppercase;
+      color: #f6f4ee;
+    }
 
-.title {
-  width: 1728px;
-  font-family: "Instrument Serif", serif;
-  font-weight: 400;
-  font-style: normal;
-  font-synthesis: none;
-  font-size: 150px;
-  line-height: 1.05;
-  letter-spacing: 0;
-  text-align: left;
-  text-transform: uppercase;
-  color: #f6f4ee;
-}
+    .marca {
+      display: inline;
+      color: #280e03;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+      padding: 0 0.14em;
+      border-radius: 0;
+      background-color: transparent;
+      background-image: linear-gradient(#c1c167, #c1c167);
+      background-repeat: no-repeat;
+      background-size: 100% 0.86em;
+      background-position: left 0.21em;
+    }
 
-.hl {
-  color: #280e03;
-  display: inline;
-  padding: 0 0.14em;
-  margin: 0 -0.14em;
-  border-radius: 0;
-  background-color: transparent;
-  background-image: linear-gradient(#c1c167, #c1c167);
-  background-repeat: no-repeat;
-  background-size: 100% 0.86em;
-  background-position: left 0.21em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-.hl-word {
-  white-space: nowrap;
-}
-
-.sub {
-  margin-top: 56px;
-  max-width: 1728px;
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  font-synthesis: none;
-  font-size: 44px;
-  line-height: 1.35;
-  letter-spacing: 0;
-  text-align: left;
-  color: #f6f4ee;
-}
-</style>
+    .sub {
+      margin-top: 56px;
+      max-width: 888px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+      font-synthesis: none;
+      font-size: 44px;
+      line-height: 1.35;
+      letter-spacing: 0;
+      text-align: left;
+      color: #f6f4ee;
+    }
+  </style>
 </head>
 <body>
-<div class="canvas">
   <img class="logo" src="../../../design/logo/png/vertical/MIYAKODO_VERTICAL3.png" alt="">
   <div class="copy">
-    <h1 class="title">TEM UMA <span class="hl hl-word">GUERRA FRIA</span> ACONTECENDO NA IA</h1>
+    <h1 class="titulo">TEM UMA <span class="marca">GUERRA FRIA</span> ACONTECENDO NA IA</h1>
     <p class="sub">Estados Unidos e China. E o preço chega na gente.</p>
   </div>
-</div>
 </body>
 </html>
