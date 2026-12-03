@@ -29,7 +29,8 @@
 html, body {
   width: 1080px;
   height: 1920px;
-  background: #f6f4ee;
+  overflow: hidden;
+  background: #1a3010;
 }
 
 .canvas {
@@ -37,8 +38,8 @@ html, body {
   width: 1080px;
   height: 1920px;
   overflow: hidden;
-  background: #f6f4ee;
-  color: #280e03;
+  background: #1a3010;
+  color: #f6f4ee;
 }
 
 .logo {
@@ -63,13 +64,12 @@ html, body {
   font-weight: 400;
   font-style: normal;
   font-synthesis: none;
-  /* 132px: em 150px o título quebra em 6 linhas e a faixa de BENCHMARK entra no mascote. 132px é o maior inteiro em que as 5 linhas e a faixa ficam fora dele. */
-  font-size: 132px;
+  font-size: 150px;
   line-height: 1.05;
   letter-spacing: 0;
   text-align: left;
   text-transform: uppercase;
-  color: #280e03;
+  color: #f6f4ee;
 }
 
 .hl {
@@ -79,7 +79,7 @@ html, body {
   margin: 0 -0.14em;
   border-radius: 0;
   background-color: transparent;
-  background-image: linear-gradient(#b6cadb, #b6cadb);
+  background-image: linear-gradient(#c1c167, #c1c167);
   background-repeat: no-repeat;
   background-size: 100% 0.86em;
   background-position: left 0.21em;
@@ -91,10 +91,19 @@ html, body {
   white-space: nowrap;
 }
 
+/* O til passa da faixa (começa em 0.21em). Fora dela, off-white. */
+.til {
+  background-image: linear-gradient(to bottom, #f6f4ee 0.21em, #280e03 0.21em);
+  background-repeat: no-repeat;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
 .sub {
   margin-top: 56px;
-  /* 400px: a linha mais longa tem 382px e fica a 86px da bochecha. Em 440px, "usa." desce sozinho. */
-  max-width: 400px;
+  max-width: 888px;
   font-family: "Poppins", sans-serif;
   font-weight: 400;
   font-style: normal;
@@ -103,27 +112,17 @@ html, body {
   line-height: 1.35;
   letter-spacing: 0;
   text-align: left;
-  color: #280e03;
-}
-
-.mascot {
-  position: absolute;
-  right: 72px;
-  bottom: 240px;
-  height: 560px;
-  width: auto;
-  display: block;
+  color: #f6f4ee;
 }
 </style>
 </head>
 <body>
 <div class="canvas">
-  <img class="logo" src="../../../design/logo/png/vertical/MIYAKODO_VERTICAL1.png" alt="">
+  <img class="logo" src="../../../design/logo/png/vertical/MIYAKODO_VERTICAL3.png" alt="">
   <div class="copy">
-    <h1 class="title">A EX-CTO DA OPENAI LANÇOU UM MODELO QUE <span class="hl"><span class="hl-word">NÃO</span> <span class="hl-word">QUER</span> <span class="hl-word">VENCER</span> <span class="hl-word">BENCHMARK</span></span></h1>
+    <h1 class="title">A EX-CTO DA OPENAI LANÇOU UM MODELO QUE <span class="hl"><span class="hl-word">N<span class="til">Ã</span>O</span> <span class="hl-word">QUER</span> <span class="hl-word">VENCER</span> <span class="hl-word">BENCHMARK</span></span></h1>
     <p class="sub">O Inkling é aberto e feito pra ser moldado por quem usa.</p>
   </div>
-  <img class="mascot" src="../../../design/mascote-e-textura/png/MASCOTE_5.png" alt="">
 </div>
 </body>
 </html>
