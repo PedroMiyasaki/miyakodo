@@ -74,7 +74,28 @@ Esta não é uma definição completa dessa voz. Ela reúne apenas os poucos pri
 - **Nunca utilizar em dash.** Reestruture a frase com ponto, vírgula, dois-pontos ou parênteses. O hífen continua válido quando sua função gramatical exigir.
 - **Nunca utilizar emojis.** Não use emojis em títulos, corpo, listas, CTAs ou como decoração visual.
 - **Evitar "LLM tone".** Escreva diretamente em português do Brasil, em vez de montar a frase em inglês e traduzi-la. Modelos tendem a transportar sintaxe, ritmo e fórmulas retóricas do inglês para o português, produzindo um texto correto, mas artificial. Leia a frase como fala e prefira construções que um brasileiro usaria naturalmente.
-  - `VICIOS.md` será o inventário desses padrões. Por enquanto, é apenas um placeholder.
+
+### Escrita em pt-BR
+
+Estes são os vícios de IA que mais aparecem nas pesquisas. Um sinal solto não é problema, o problema é repetir, ou juntar vários no mesmo trecho.
+
+- **Contraste de palco.** Evite "não é X, é Y" e "não só X, mas também Y" quando ninguém tinha dito X. Diga o que a coisa é.
+- **Três em fila.** Não force listas de três. Use dois, quatro ou um só, conforme o conteúdo.
+- **Importância sem fato.** Corte "papel crucial", "faz toda a diferença", "o segredo está em", "a boa notícia é que", "o primeiro passo". Mostre o número, o caso ou o efeito.
+- **Vocabulário de manual.** Prefira a palavra simples: "usar", não "utilizar" nem "alavancar"; "é", não "configura-se como"; "ver", não "mergulhar em". Cuidado com palavra longa e substantivo abstrato onde cabe um verbo.
+- **Abertura e fechamento de manual.** Não comece com "no mundo atual" nem anuncie o que vem. Não termine resumindo o que acabou de dizer ("por fim", "em suma"). Pare quando acabar.
+- **Gerúndio de enfeite no fim da frase** ("garantindo", "destacando", "promovendo"). Corte, ou vire uma frase com fato.
+- **Ritmo.** Misture frase curta e longa, e use a vírgula que a fala pediria. Texto só com frases do mesmo tamanho soa máquina.
+- **Específico.** Nada de "especialistas dizem" ou "estudos mostram" sem nomear quem e o quê.
+
+### Características da minha escrita (não remover)
+
+Estes traços são naturais e valiosos. Não os trate como vício de IA nem os apare em nome de "texto limpo".
+
+- **Intensificação e posição.** Uso "muito", "bem", "justamente", "realmente", "de fato", "demais", "nunca jamais". Mantenha. Também uso "na minha opinião", "na minha experiência" e "sinceramente". O que corto são adjetivos grandiosos sem fato.
+- **Frases longas com encaixe,** quando o raciocínio pede. Não quebre tudo em frase curta.
+- **Apelo direto ao "você".** Ex.: "eu te peço, por favor". Mantenha.
+- **Termos técnicos em inglês** quando são o nome usado no mercado (evals, hype, use case).
 
 ## Git
 
