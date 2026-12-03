@@ -23,15 +23,15 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     html, body {
-      width: 1080px;
-      height: 1920px;
+      width: 1920px;
+      height: 1080px;
       overflow: hidden;
       background: #1a3010;
     }
 
     .logo {
       position: absolute;
-      top: 312px;
+      top: 64px;
       right: 96px;
       width: 150px;
       height: auto;
@@ -40,19 +40,19 @@
 
     .copy {
       position: absolute;
-      top: 520px;
       left: 96px;
-      width: 888px;
+      width: 1728px;
+      /* Abaixo do logo (bottom 214) com folga para a ascendente da Instrument Serif. */
+      top: 280px;
     }
 
     .titulo {
-      width: 888px;
+      width: 1728px;
       font-family: "Instrument Serif", serif;
       font-weight: 400;
       font-style: normal;
       font-synthesis: none;
-      /* 150px estoura a área segura: o título quebra em 9 linhas e o subtítulo passa de y=1680. 134px é o maior inteiro que ainda cabe. */
-      font-size: 134px;
+      font-size: 150px;
       line-height: 1.05;
       letter-spacing: 0;
       text-align: left;
@@ -76,7 +76,7 @@
 
     .sub {
       margin-top: 56px;
-      max-width: 888px;
+      max-width: 1728px;
       font-family: "Poppins", sans-serif;
       font-weight: 400;
       font-style: normal;
