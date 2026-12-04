@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>O fornecedor mostrou 177% e eu não sei a conta</title>
+<meta name="ideia" content="https://app.notion.com/p/42cffe7442fd81ce9692c91b0f4c7a87">
+<meta name="acp-phase" content="A · Audience">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --paper: #f6f4ee;
+  --ink: #280e03;
+  --mute: #aba199;
+  --green: #1a3010;
+  --accent: #db3c05;
+  --gold: #c1c167;
+  --serif: "Instrument Serif", "Times New Roman", serif;
+  --sans: "Poppins", sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #aba199;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+  padding: 48px 0 80px;
+}
+
+.slide {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 72px 80px 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide.dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo { height: 42px; width: auto; display: block; }
+
+.handle {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.dark .handle { color: var(--gold); }
+
+.kicker {
+  margin-top: 48px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 20px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.dark .kicker { color: var(--gold); }
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 132px;
+  line-height: 0.9;
+  max-width: 10ch;
+}
+
+h1 em { font-style: italic; color: var(--gold); }
+
+.sub {
+  margin-top: 28px;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.35;
+  max-width: 22em;
+}
+
+.dark .sub { color: var(--paper); }
+
+.bar {
+  margin-top: auto;
+  background: var(--green);
+  color: var(--paper);
+  margin-left: -80px;
+  margin-right: -80px;
+  margin-bottom: -80px;
+  padding: 48px 80px 56px;
+  font-family: var(--serif);
+  font-size: 52px;
+  line-height: 1.05;
+}
+
+.rows {
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  border-top: 3px solid var(--ink);
+  padding: 40px 0 36px;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 28px;
+  align-items: baseline;
+}
+
+.row i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 64px;
+  line-height: 0.9;
+  color: var(--accent);
+}
+
+.row b {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.05;
+}
+
+.fonte {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.4;
+  color: var(--green);
+  max-width: 36em;
+}
+
+.conta {
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.linha-conta {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 16px;
+  align-items: baseline;
+  border-bottom: 2px solid var(--ink);
+  padding: 18px 0 14px;
+}
+
+.linha-conta span {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.linha-conta b {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 84px;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.linha-conta.total b { color: var(--accent); }
+
+.nota {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-size: 30px;
+  line-height: 1.35;
+  max-width: 24em;
+}
+
+.pct {
+  margin-top: 8px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 280px;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+
+.formula {
+  margin-top: 12px;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.35;
+}
+
+h2 {
+  margin-top: 24px;
+  font-size: 84px;
+  line-height: 0.96;
+  max-width: 14ch;
+}
+
+h2 em { font-style: italic; color: var(--accent); }
+
+.rules {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.rule {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.rule i {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 52px;
+  line-height: 0.9;
+  color: var(--accent);
+}
+
+.rule p {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.25;
+  padding-top: 6px;
+}
+
+.par {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.box {
+  min-height: 420px;
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.box.verde { background: var(--green); color: var(--paper); }
+.box.tinta { background: var(--ink); color: var(--paper); }
+
+.box span {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.box b {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 120px;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+}
+
+.box p {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+.slide.proj h2 {
+  margin-top: 48px;
+  font-size: 108px;
+  max-width: 12ch;
+  color: var(--paper);
+}
+
+.slide.proj .sub { font-size: 36px; max-width: 16em; }
+
+.leva {
+  margin-top: 48px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.leva li {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 1.25;
+  padding-left: 28px;
+  border-left: 4px solid var(--accent);
+}
+</style>
+</head>
+<body>
+
+<section class="slide dark">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Fornecedor</p>
+  <h1>Mostrou <em>177%.</em></h1>
+  <p class="sub">A conta cabe em duas linhas. O resto não veio escrito.</p>
+  <p class="bar">Eu não sei o que entrou.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Doze meses</p>
+  <h2>Os dois números.</h2>
+  <div class="rows">
+    <div class="row"><i>138,6</i><b>Rodar os agentes, em mil reais.</b></div>
+    <div class="row"><i>384</i><b>O mesmo trabalho manual, estimado, em mil reais.</b></div>
+  </div>
+  <p class="fonte">Exame, 3 de dezembro de 2026, 11h29. Operação interna da Claranet, cerca de 16 mil chamados por mês. Números divulgados pela empresa.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A subtração</p>
+  <h2>A diferença, antes de dividir.</h2>
+  <div class="conta">
+    <div class="linha-conta"><span>Manual</span><b>384</b></div>
+    <div class="linha-conta"><span>Menos</span><b>138,6</b></div>
+    <div class="linha-conta total"><span>Diferença</span><b>245,4</b></div>
+  </div>
+  <p class="fonte">Mil reais. 384 menos 138,6. A Exame registra essa diferença como a base do retorno.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">A divisão</p>
+  <p class="pct">177%</p>
+  <p class="formula">245,4 dividido por 138,6.</p>
+  <p class="nota">O percentual é sobre o custo de rodar os agentes. Não é sobre os 384 mil.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O que ficou de fora</p>
+  <h2>Dois custos sem linha.</h2>
+  <div class="rules">
+    <div class="rule"><i>01</i><p>Desenvolvimento.</p></div>
+    <div class="rule"><i>02</i><p>Implantação.</p></div>
+    <div class="rule"><i>03</i><p>O material não diz se os dois entram nos 138,6 mil.</p></div>
+  </div>
+</section>
+
+<section class="slide dark proj">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL3.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">O próximo ciclo</p>
+  <h2>R$ 2,27 milhões.</h2>
+  <p class="sub">Projeção de produtividade. Não é ganho já realizado.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Não misture</p>
+  <h2>Outras duas afirmações.</h2>
+  <div class="par">
+    <div class="box verde">
+      <span>Horas</span>
+      <b>92%</b>
+      <p>menos horas manuais, no mesmo volume.</p>
+    </div>
+    <div class="box tinta">
+      <span>Tempo</span>
+      <b>82%</b>
+      <p>a menos no tempo médio de resolução.</p>
+    </div>
+  </div>
+  <p class="fonte">Afirmações da Claranet no mesmo material. Não fecham a conta dos 177%.</p>
+</section>
+
+<section class="slide">
+  <header class="top">
+    <img class="logo" alt="Miyakodo" src="../../../../../design/logo/png/horizontal/MIYAKODO_HORIZONTAL2.png">
+    <p class="handle">@pedro.miyasaki.ia</p>
+  </header>
+  <p class="kicker">Antes de aceitar</p>
+  <h2>Três linhas na conta.</h2>
+  <ul class="leva">
+    <li>O que é custo de rodar.</li>
+    <li>O que é custo de construir.</li>
+    <li>O que ainda é projeção.</li>
+  </ul>
+  <p class="fonte">No curso de IA pra empresários, a conta do fornecedor abre nessas três linhas.</p>
+</section>
+
+</body>
+</html>

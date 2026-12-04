@@ -1,0 +1,22 @@
+O fornecedor mostrou 177%. A conta da Claranet, publicada pela Exame em 3 de dezembro, cabe em duas linhas.
+
+Em 12 meses, rodar os agentes custou R$ 138,6 mil. A empresa estima R$ 384 mil para o mesmo trabalho manual. A diferença é R$ 245,4 mil. Dividida pelo custo de rodar, dá 177%. O percentual é sobre o custo dos agentes, não sobre os 384 mil.
+
+O material não diz se desenvolvimento e implantação entram nos R$ 138,6 mil. Os R$ 2,27 milhões do próximo ciclo são projeção de produtividade, não ganho já realizado.
+
+92% menos horas manuais e 82% a menos no tempo de resolução são outras afirmações da empresa. Não fecham essa conta.
+
+Antes de aceitar o percentual, três linhas. O que é custo de rodar. O que é custo de construir. O que ainda é projeção.
+
+No curso de IA pra empresários, a conta do fornecedor abre assim.
+
+Fonte: Exame, André Lopes, 3 de dezembro de 2026, 11h29.
+https://exame.com/inteligencia-artificial/com-ia-em-16-mil-chamados-de-ti-por-mes-claranet-leva-tecnologia-brasileira-para-operar-no-exterior/
+
+#ia #fornecedor #gestao
+
+---
+Caracteres: 1049
+ACP Phase: A · Audience
+Uso: legenda do Instagram. O texto se sustenta sem os slides.
+Ideia: https://app.notion.com/p/42cffe7442fd81ce9692c91b0f4c7a87
